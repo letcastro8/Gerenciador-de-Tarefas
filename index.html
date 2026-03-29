@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gereciador de Trefas</title>
+    <link rel="stylesheet" href="style.css"> <!--Link da pattye d Java script e Css-->
+    <script src="script.js"></script>
+    
+</head>
+<body>
+    <h1>Lista de Tarefas</h1>
+<br>
+<input type="text" id="titulo" placeholder="Título"> <!--O input é colocado para coletas os dados inseridos em um formulário , no caso ai ele está coletando os dados do Titulo.-->
+<br>
+<input type="text" id="descricao" placeholder="Descrição">
+<br>
+<button onclick="adicionarTarefa()">Adicionar</button><!--Aqui está  botão de adiocionar onde está também uma função do Java Script "adicionarTarefas() para que os dados enviados no botão Adicionar sejam enviados automaticamente. "-->
+     <br>
+<h2>Prioridade</h2>
+<br>
+<select id="prioridade"><!--Aqui temos as opções da prioridade das tarefas , em que usamos o  comando "option" para mostrar a variedade de opções que a Prioridade tem.-->
+    <option value="Baixa">Baixa</option>
+    <option value="Média">Média</option>
+    <option value="Alta">Alta</option>
+</select>
+<br>
+<br>
+<h2>Buscar Tarefas</h2>
+<br>
+<input type="text" id="pesquisa" placeholder="Pesquisar..." onkeyup="listarTarefas()"><!--Aqui vemos novamente um comando do Java , nesse caso com colocamos algo em "Pesquisar" vemos que ele vai buscar lá na listarTarefas() as informações. -->
+<br><br>
+
+
+<ul id="lista"></ul>
+
+
+</body>
+</html>
+</html>

@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    text-align: center;
+   background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url("pexels-ninh-tien-dat-393934339-33315924.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+input, select, button {
+    margin: 5px;
+    padding: 8px;
+}
+
+li {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+    list-style:none;
+}
+
+h1 {
+    border: 2px solid white;   /* cor e espessura da borda */
+    display: inline-block;     /* faz a borda ficar só no texto */
+    padding: 10px 20px;        /* espaço interno */
+    border-radius: 10px;       /* borda arredondada */
+   
+    color: white;
+}
+
+
+h2 {
+    border: 2px solid white;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 10px; 
+    color: white;
+}
+
+
+
+    
